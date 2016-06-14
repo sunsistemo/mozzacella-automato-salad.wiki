@@ -1,6 +1,6 @@
 # 14-06-2016
 * Make roadmap
-* Implement rule generator
+* Implement rule generator (python)
 * Read papers
 
 # 13-06-2016
