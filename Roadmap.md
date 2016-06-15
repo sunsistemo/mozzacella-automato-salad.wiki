@@ -1,5 +1,5 @@
 * Find randomness measures and choose one or several (15 juni)
-* ~Make 1D CA in python {pypy ~Victor} (15 juni)~
+* ~~Make 1D CA in python {pypy ~Victor} (15 juni)~~
 * Explore ways to convert CA output to random number and choose one or several (15 juni)
 * Test measure on existing random number generators (15 juni)
  * /dev/random
