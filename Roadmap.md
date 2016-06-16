@@ -2,7 +2,6 @@
 * ~~Explore ways to convert CA output to random number and choose one or several (16 juni)~~
 * ~~Find randomness measures and choose one or several (16 juni)~~
  - Conclusion: Dieharder!
- - Blabla
 * Test measure on existing random number generators (16 juni)
  * /dev/random
  * /dev/urandom
