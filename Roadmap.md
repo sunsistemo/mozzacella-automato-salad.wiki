@@ -1,6 +1,6 @@
 * ~~Make 1D CA in python {pypy ~Victor} (15 juni)~~
 * ~~Explore ways to convert CA output to random number and choose one or several (16 juni)~~
-* Find randomness measures and choose one or several (16 juni)
+* ~~Find randomness measures and choose one or several (16 juni)~~ [Dieharder](http://www.phy.duke.edu/~rgb/General/dieharder.php)
 * Test measure on existing random number generators (16 juni)
  * /dev/random
  * /dev/urandom
